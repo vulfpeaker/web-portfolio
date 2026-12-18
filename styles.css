@@ -386,6 +386,16 @@ html:not(.js) .work-plus { display: none; }
 .work-link:hover { color: var(--champagne); border-bottom-color: var(--champagne); }
 .work-link:hover .ar { transform: translate(4px, -4px); }
 
+.work-quote {
+  margin: 22px 0 0;
+  padding-left: 16px;
+  border-left: 1px solid var(--champagne);
+  max-width: 52ch;
+}
+.work-panel-body .work-quote p { color: var(--bone); font-style: italic; }
+.work-quote cite { display: block; margin-top: 8px; font-style: normal; color: var(--dim); font-size: .75em; letter-spacing: .08em; text-transform: uppercase; }
+.work-panel-body .work-credit { margin-top: 16px; font-size: .75em; letter-spacing: .08em; text-transform: uppercase; }
+
 /* Mobile / tablet: stacked cards */
 @media (max-width: 1023px) {
   .work { padding-top: clamp(26px, 5vw, 40px); }
