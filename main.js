@@ -161,6 +161,11 @@
       var next = row.getAttribute('data-open') === 'true' ? 'false' : 'true';
       row.setAttribute('data-open', next);
       this.setAttribute('aria-expanded', next);
+
+      var video = row.querySelector('video');
+      if (!video) return;
+      if (next === 'false') video.pause();
+      else if (!reduce) video.play().catch(function () {}); // autoplay refused: controls remain
     }, PASSIVE);
   }
 
@@ -206,6 +211,13 @@
       if (!listHover.matches) return;
       var row = e.target.closest ? e.target.closest('.work') : null;
       if (!row) return;
+
+      // the floating preview must not cover the row's own video
+      if (e.target.closest('.work-panel') && row.querySelector('video')) {
+        shown = false;
+        prev.classList.remove('is-on');
+        return;
+      }
 
       var src = row.getAttribute('data-shot');
       if (src && prevImg.getAttribute('src') !== src) prevImg.setAttribute('src', src);

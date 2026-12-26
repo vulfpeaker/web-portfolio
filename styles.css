@@ -373,6 +373,17 @@ html:not(.js) .work-panel { grid-template-rows: 1fr; }
 html:not(.js) .work-panel-in { visibility: visible; }
 html:not(.js) .work-plus { display: none; }
 
+.work-video {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  aspect-ratio: 1440 / 908;
+  margin-top: 22px;
+  border-radius: 4px;
+  background: var(--surface);
+}
+
 .work-link {
   display: inline-flex;
   align-items: center;
