@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ORVEN perfume: 3D concept store by axid.team</title>
+<meta name="description" content="A concept perfume store in plain JavaScript. Scroll to turn the bottle, tap a scent and the whole site changes colour.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://vulfpeaker.github.io/web-portfolio/orven/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vulfpeaker.github.io/web-portfolio/orven/">
+<meta property="og:title" content="ORVEN: a 3D perfume store in code">
+<meta property="og:description" content="Scroll to turn the bottle. Tap a scent and the whole site changes colour. Concept by axid.team.">
+<meta property="og:image" content="https://vulfpeaker.github.io/web-portfolio/orven/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="anton.woff2">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div id="old" aria-hidden="true">
+  <div class="f bar"><span>ORVEN Perfume Shop</span><i></i></div>
+  <div class="col">
+    <p class="f h">Welcome to our website!</p>
+    <p class="f p">We are a team of professionals. We offer high quality products at affordable prices.</p>
+    <div class="f frame"></div>
+    <p class="f nm">Perfume No. 1</p><p class="f st">★★★★☆</p><p class="f pr">$148.00</p>
+    <p class="f btn">BUY NOW</p>
+    <div class="cards"><p class="f c">Quality</p><p class="f c">Delivery</p><p class="f c">Support</p></div>
+  </div>
+  <p class="cap"><span>Your product is great.</span><span>Your website says otherwise.</span></p>
+</div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="ORVEN, back to top">ORVEN</a>
+  <p class="bag" aria-live="polite">Bag <span id="cnt">0</span></p>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1"><h1 id="h1" class="vh">ORVEN, eau de parfum</h1></section>
+  <section class="notes" aria-label="Notes">
+    <article><p>Top note</p><h2 data-n="0">Blood orange peel</h2></article>
+    <article><p>Heart</p><h2 data-n="1">Birch smoke</h2></article>
+    <article><p>Base</p><h2 data-n="2">Warm skin musk</h2></article>
+  </section>
+  <section class="pick" aria-label="Choose a scent"></section>
+  <section class="end">
+    <div class="a"><h2>Now<br>they<br>match.</h2></div>
+    <div class="b">
+      <p class="lead">Your product deserves this too.</p>
+      <p>Design by you, or design and code by us. This page is plain JavaScript and three.js, no builder.</p>
+      <p class="cta"><a class="btn1" href="https://t.me/Vulf_peaker">Message on Telegram</a><a class="btn2" href="../en/#works">See other work</a></p>
+      <p class="fine">ORVEN is a fictional brand. Concept by axid.team. <button type="button" id="again">Show the old site again</button></p>
+    </div>
+  </section>
+</main>
+
+<div class="prod" id="prod">
+  <div class="info"><p class="name" id="nm">Blood Orange</p><p class="sub" id="sb">Bitter peel, warm smoke.<br>50 ml, $148</p></div>
+  <div class="sw" role="radiogroup" aria-label="Scent">
+    <button type="button" role="radio" aria-checked="true" aria-label="Blood Orange" style="--c:#ff4310"></button>
+    <button type="button" role="radio" aria-checked="false" aria-label="Wet Fern" style="--c:#c3f22e"></button>
+    <button type="button" role="radio" aria-checked="false" aria-label="Night Iris" style="--c:#3a22ff"></button>
+  </div>
+  <button type="button" class="add" id="add"><span>Add to bag</span></button>
+</div>
+<noscript><style>#old,.prod,#gl{display:none}body{background:#ff4310}</style></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
